@@ -3,7 +3,9 @@
 Patient records for one private clinic (Persian, right to left, Jalali dates). Each folder named with a date and time
 is one published release. Earlier folders are never changed.
 
-**Use the newest folder: `2026-11-18_05-19`.** On a server:
+**Use the newest folder: `2026-11-29_17-21`.** This release was made by OpenAI Codex.
+
+On a server:
 
 ```
 git clone https://github.com/MMACABRE/KLERK.git /opt/clinic        # first time; later: git -C /opt/clinic pull --ff-only
