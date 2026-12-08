@@ -18,3 +18,7 @@ server). A server that runs the old app moves only with `$newest/docs/DEPLOY-AGE
 Folders with `backend/` and `deploy/images.lock` are the new app (Django, MySQL, Vue) and need no build on the
 server. Folders with `backend/` but no `images.lock` build on the server (needs Docker Hub, PyPI, npm). Folders
 without `backend/` are the old app (Node, SQLite).
+
+## Owner dashboard
+
+For the standalone dashboard, see [KLERK Owner Dashboard 0.1.0 (O.D.B)](./KLERK%20Owner%20Dashboard%200.1.0%20%28O.D.B%29/README.md).
