@@ -21,4 +21,4 @@ without `backend/` are the old app (Node, SQLite).
 
 ## Owner dashboard
 
-For the standalone dashboard, see [KLERK Owner Dashboard 0.1.1 (O.D.B)](./KLERK%20Owner%20Dashboard%200.1.1%20%28O.D.B%29/README.md).
+For the standalone dashboard, see [KLERK Owner Dashboard 0.1.2 (O.D.B)](./KLERK%20Owner%20Dashboard%200.1.2%20%28O.D.B%29/README.md).
