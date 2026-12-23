@@ -3,7 +3,7 @@
 Patient records for one private clinic (Persian, right to left, Jalali dates). Each folder named with a date and time
 is one published release. Earlier folders are never changed.
 
-**Use the newest folder: `2026-11-29_17-21`.** This release was made by OpenAI Codex.
+**Use the newest folder: `2026-12-23_13-59`.** This release was made by Google Antigravity (Gemini Neon).
 
 On a server:
 
@@ -18,7 +18,3 @@ server). A server that runs the old app moves only with `$newest/docs/DEPLOY-AGE
 Folders with `backend/` and `deploy/images.lock` are the new app (Django, MySQL, Vue) and need no build on the
 server. Folders with `backend/` but no `images.lock` build on the server (needs Docker Hub, PyPI, npm). Folders
 without `backend/` are the old app (Node, SQLite).
-
-## Owner dashboard
-
-For the standalone dashboard, see [KLERK Owner Dashboard 0.1.2 (O.D.B)](./KLERK%20Owner%20Dashboard%200.1.2%20%28O.D.B%29/README.md).

@@ -1,0 +1,13 @@
+# The finished images of this release. Written by tools/build-images.sh; do not edit by hand.
+# deploy/fetch-images.sh puts them on the server (offline file, or ghcr.io by digest), and docker-compose.yml runs
+# them. Nothing is built on the server.
+IMAGES_TAG=867e5f7c5ec0
+BACKEND_IMAGE=ghcr.io/mmacabre/klerk-backend:867e5f7c5ec0
+BACKEND_DIGEST=sha256:2948d0fefce8298ab8545bcd39dff2c1ff9aa5067810acec54aba6d9c36aa0ec
+WEB_IMAGE=ghcr.io/mmacabre/klerk-web:867e5f7c5ec0
+WEB_DIGEST=sha256:fca3286b74c75e7d071697884218ff91c7567cec25c96bd4f441968853dbac50
+MYSQL_IMAGE=ghcr.io/mmacabre/klerk-mysql:8.4.13
+MYSQL_DIGEST=sha256:4a53615928160a77ef514d1e5038052b0015edc59980c4c1adaadd8d7b72a7e5
+IMAGES_TAR=klerk-images-867e5f7c5ec0.tar.gz
+IMAGES_TAR_SHA256=b41aba3a9b76209721b4cac8306c0fda6a5f223f2e99e08cc8dea4af8e189e90
+IMAGES_TAR_URL=https://github.com/MMACABRE/KLERK/releases/download/images-867e5f7c5ec0/klerk-images-867e5f7c5ec0.tar.gz
