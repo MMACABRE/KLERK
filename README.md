@@ -3,7 +3,7 @@
 Patient records for one private clinic (Persian, right to left, Jalali dates). Each folder named with a date and time
 is one published release. Earlier folders are never changed.
 
-**Use the newest folder: `2026-12-23_13-59`.** This release was made by Google Antigravity (Gemini Neon).
+**Use the newest folder: `2026-12-23_17-48`.** This release was made by OpenAI Codex.
 
 On a server:
 
